@@ -21,7 +21,7 @@ func CGSCopyRegisteredCursorImages(_ cid: Int32, _ name: UnsafeMutablePointer<CC
                                    _ dur: UnsafeMutablePointer<CGFloat>, _ images: UnsafeMutablePointer<Unmanaged<CFArray>?>) -> Int32
 
 // MARK: - 宠物皮肤
-// 一个皮肤 = 一个文件夹：theme.cursor（37 个指针）+ idle.plist（跳舞/睡觉）+ MenuIcon.png，文件夹名就是宠物名。
+// 一个皮肤 = 一个文件夹：theme.cursor（39 个指针）+ idle.plist（跳舞/睡觉）+ MenuIcon.png，文件夹名就是宠物名。
 // 来源两处：App 内置（Resources/Skins），用户自己加的（~/Library/Application Support/OrangeCatCursor/Skins），同名时用户的优先。
 struct Skin {
     let name: String
@@ -107,10 +107,17 @@ enum Cursors {
         }
     }
 
+    /// 后来补上的指针 → 借用哪个已有指针的图。早先做的皮肤（内置的、用户自己加的）没有这几个，套用时补上
+    static let fallbacks = [
+        "com.apple.cursor.20": "com.apple.cursor.7",          // 表格单元格十字 ← 十字瞄准
+        "com.apple.cursor.39": "com.apple.coregraphics.Move", // 四向移动（菱形）← 移动
+    ]
+
     static func apply() -> (ok: Int, failed: [String]) {
-        guard let cursors = loadCursors(Skins.current()?.theme) else {
+        guard var cursors = loadCursors(Skins.current()?.theme) else {
             return (0, ["没有可用的宠物皮肤"])
         }
+        for (name, from) in fallbacks where cursors[name] == nil { cursors[name] = cursors[from] }
         backupDefaultsIfNeeded(names: Array(cursors.keys))
         return register(cursors)
     }

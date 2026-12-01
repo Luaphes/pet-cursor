@@ -30,6 +30,8 @@ MAC_MAP = {
     **{f"com.apple.cursor.{i}": "10_斜向调整_右上左下" for i in (29, 30, 37)},
     "com.apple.cursor.40": "11_帮助",
     "com.apple.cursor.7": "12_十字瞄准", "com.apple.cursor.8": "12_十字瞄准",
+    "com.apple.cursor.20": "12_十字瞄准",   # 表格单元格十字
+    "com.apple.cursor.39": "06_移动",       # 四向移动（菱形）
     "com.apple.coregraphics.Copy": "13_复制", "com.apple.cursor.5": "13_复制",
     "com.apple.cursor.12": "14_张开爪", "com.apple.cursor.11": "15_抓紧爪",
     "com.apple.cursor.42": "16_放大",

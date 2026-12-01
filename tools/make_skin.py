@@ -306,7 +306,7 @@ def sleep_frames(arrow, pet, sc, n=6):
 
 # ---------- 4. 生成宠物文件夹 ----------
 def make_skin_dir(sprites, idle, name, out):
-    """切图 → 宠物文件夹 <out>/<name>/：theme.cursor（37 个系统指针）+ idle.plist（跳舞/睡觉）+ MenuIcon.png。"""
+    """切图 → 宠物文件夹 <out>/<name>/：theme.cursor（39 个系统指针）+ idle.plist（跳舞/睡觉）+ MenuIcon.png。"""
     tmp = tempfile.mkdtemp()
     env = dict(os.environ, MAC_POINTS="40", IDLE_DIR=idle)
     subprocess.run([sys.executable, os.path.join(HERE, "build.py"), sprites, tmp, name], check=True, env=env,

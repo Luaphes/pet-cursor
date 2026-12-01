@@ -498,6 +498,7 @@ enum SkinMaker {
             "com.apple.cursor.13": "03_链接", "com.apple.cursor.3": "04_不可用",
             "com.apple.coregraphics.Wait": "05_忙碌", "com.apple.cursor.4": "05_忙碌", "com.apple.coregraphics.Move": "06_移动",
             "com.apple.cursor.40": "11_帮助", "com.apple.cursor.7": "12_十字瞄准", "com.apple.cursor.8": "12_十字瞄准",
+            "com.apple.cursor.20": "12_十字瞄准", "com.apple.cursor.39": "06_移动",
             "com.apple.coregraphics.Copy": "13_复制", "com.apple.cursor.5": "13_复制",
             "com.apple.cursor.12": "14_张开爪", "com.apple.cursor.11": "15_抓紧爪", "com.apple.cursor.42": "16_放大"]
         for i in [17, 18, 19, 27, 28, 38] { m["com.apple.cursor.\(i)"] = "07_左右调整" }
@@ -600,7 +601,7 @@ enum SkinMaker {
     A character sprite sheet of ONE cute chibi [在这里写你的宠物：品种、毛色、特征，如 grey-and-white British Shorthair cat with round face and yellow eyes, matching the attached photo], drawn 20 times in a strict grid of 4 columns x 5 rows. Every cell shows the exact same character (same markings, same proportions, same colors) in a different pose. Style: kawaii sticker, big head, big shiny eyes, small body, thick dark brown outline (#3A2014) around the whole figure, flat colors, soft pink blush, no gradients, no shadows, no ground. Background: one flat solid pure green #00FF00 everywhere (if the pet has any green on it, use pure magenta #FF00FF instead), no texture, no grid lines, no borders. Each figure is centered in its cell, fully inside it, with wide empty space between figures; figures never touch or overlap. No text, no letters, no numbers, no arrows, no symbols, no props.
     Anatomy: in every cell the pet has exactly TWO front legs and TWO hind legs, never an extra paw, arm or leg.
     Rows 1-4 (16 poses): the pet sits facing forward with both front paws resting on the ground in front of her; she never raises a paw in these 16; vary only the face and head mood:
-    1 happy smile, 2 calm focused, 3 excited sparkling eyes, 4 pouty grumpy, 5 waiting with a sweat drop, 6 determined, 7 leaning to one side, 8 sitting up tall, 9 head tilted left, 10 head tilted right, 11 confused, 12 one eye closed aiming, 13 winking, 14 cheerful open mouth, 15 tense gritting teeth, 16 curious wide eyes.
+    1 happy smile, 2 calm focused, 3 excited sparkling eyes, 4 pouty grumpy, 5 waiting with a sweat drop, 6 confident cheerful smile ready to go, 7 leaning to one side, 8 sitting up tall, 9 head tilted left, 10 head tilted right, 11 confused, 12 one eye closed aiming, 13 winking, 14 cheerful open mouth, 15 tense gritting teeth, 16 curious wide eyes.
     Row 5: 17 dancing with both front paws up, 18 dancing waving one paw, 19 dancing with eyes closed and arms out, 20 curled up asleep with eyes closed.
     """
 }
